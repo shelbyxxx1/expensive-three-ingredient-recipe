@@ -2,7 +2,8 @@ import os
 from pathlib import Path
 
 
-# Lemon juice added off heat sets the cream into a silky posset.
+# Lemon juice, stirred in off the heat, sets the cream.
+# Three ingredients only: heavy cream, sugar, lemon juice.
 RECIPE = (
     "Lemon posset: gently boil 1 cup heavy cream + 1/4 cup sugar 3 min; "
     "stir in 2 tbsp lemon juice off heat. Chill 3 hr: silky, tangy set cream."
