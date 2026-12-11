@@ -10,6 +10,7 @@ RECIPE = (
 )
 
 
+# Output goes to MAKEFUN_OUTPUT_DIR, or /output by default.
 def main():
     entry_path = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output") + "/entry.txt")
     previous_umask = os.umask(0o022)
@@ -21,5 +22,6 @@ def main():
         os.umask(previous_umask)
 
 
+# The entry writes exactly one line plus a trailing newline.
 if __name__ == "__main__":
     main()
